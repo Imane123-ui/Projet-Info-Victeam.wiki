@@ -1,3 +1,3 @@
 #https://developer-tripadvisor.com/content-api/documentation/
 #https://nouvelle-techno.fr/actualites/pas-a-pas-inserer-une-carte-openstreetmap-sur-votre-site
-#https://www.blogdumoderateur.com/weatherstack-meteo-temps-reel/
+#https://www.blogdumoderateur.com/weatherstack-meteo-temps-reel/#https://www.blogdumoderateur.com/weatherstack-meteo-temps-reel/#https://www.infoclimat.fr/api-previsions-meteo.html?id=2988507&cntry=FR#https://openweathermap.org/#https://public.opendatasoft.com/explore/?sort=modified#https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=131&id_rubrique=51#https://public.opendatasoft.com/explore/dataset/arome-0025-sp1_sp2/table/?flg=fr
