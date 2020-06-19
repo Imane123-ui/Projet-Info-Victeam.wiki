@@ -1,7 +1,8 @@
-_#MYSQL_
+_#MYSQL-PHP(abandonné)_
 * _https://dev.mysql.com/doc/mysql-getting-started/en/_
 * _https://www.mysqltutorial.org/_
 * _http://g2pc1.bu.edu/~qzpeng/manual/MySQL%20Commands.htm_
+* https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237816-preparez-votre-environnement-de-travail
 
 #DJANGO.models->SQLITE
 * https://docs.djangoproject.com/fr/3.0/ref/databases/
