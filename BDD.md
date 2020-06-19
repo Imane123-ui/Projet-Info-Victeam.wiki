@@ -4,9 +4,12 @@ _#MYSQL_
 * _http://g2pc1.bu.edu/~qzpeng/manual/MySQL%20Commands.htm_
 
 #DJANGO.models->SQLITE
+* https://docs.djangoproject.com/fr/3.0/ref/databases/
 * https://docs.djangoproject.com/fr/2.2/topics/db/models/#automatic-primary-key-fields
 * https://docs.djangoproject.com/fr/2.2/topics/db/queries/
 * https://docs.djangoproject.com/fr/3.0/ref/forms/fields/
+* https://docs.djangoproject.com/fr/2.2/topics/db/models/
+* https://docs.djangoproject.com/fr/3.0/ref/models/expressions/
 
 #SQLITE
 * http://www.iapswebdesign.com/books/web-programming/sqlitestudio-manual.pdf
